@@ -1,0 +1,25 @@
+{
+  "name": "figma-icon-search-plugin",
+  "version": "1.0.0",
+  "description": "Figma plugin to search and import open source icons",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build:ui": "vite build",
+    "build:code": "tsc -p tsconfig.code.json",
+    "build": "npm run build:ui && npm run build:code"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.292.0"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.85.0",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.2.0",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.0",
+    "vite-plugin-singlefile": "^0.13.5"
+  }
+}
